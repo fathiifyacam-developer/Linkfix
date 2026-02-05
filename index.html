@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Linktree Pesantren An-Nawawi Tanara</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-image: url('aset/background.jpg');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .container {
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(10px);
+      width: 90%;
+      max-width: 420px;
+      border-radius: 20px;
+      padding: 30px 20px;
+      text-align: center;
+      box-shadow: 0 0 30px rgba(0, 0, 0, 0.15);
+      animation: fadeIn 1.2s ease-out;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(40px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .logo {
+      width: 80px;
+      margin: 0 auto 15px;
+      display: block;
+    }
+
+    h1 {
+      font-size: 20px;
+      margin: 10px 0 5px;
+      color: #222;
+    }
+
+    p {
+      font-size: 14px;
+      color: #666;
+      margin-bottom: 25px;
+    }
+
+    .link-button {
+      display: flex;
+      align-items: center;
+      background-color: #f3f3f3;
+      border: none;
+      padding: 12px 16px;
+      margin: 10px 0;
+      border-radius: 12px;
+      text-align: left;
+      cursor: pointer;
+      transition: background 0.3s, transform 0.2s;
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+    }
+
+    .link-button:hover {
+      background-color: #e3e3e3;
+      transform: translateY(-2px);
+    }
+
+    .link-button img {
+      width: 22px;
+      margin-right: 12px;
+    }
+    
+
+    .social-icons {
+      margin-top: 25px;
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+    }
+
+    .social-icons a {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background-color: white;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: transform 0.2s;
+    }
+
+    .social-icons a:hover {
+      transform: scale(1.1);
+    }
+
+    .social-icons img {
+      width: 22px;
+      height: 22px;
+    }
+  .footer {
+      margin-top: 20px;
+      font-size: 12px;
+      color: #999;
+      background: rgba(255, 255, 255, 0.7);
+      padding: 8px 12px;
+      border-radius: 8px;
+    }
+    @media (max-width: 600px) {
+      .container {
+        margin: 20px;
+        padding: 25px 15px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <img class="logo" src="https://i.postimg.cc/14RHjPdd/logo-penata.png" alt="Logo Pesantren">
+
+    <h1>Pesantren An-Nawawi Tanara</h1>
+    <p>Link Akses Pendaftaran & Informasi Seputar Pesantren </p>
+
+    <a class="link-button" href="https://wa.me/6282260416682" target="_blank">
+      <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" alt="WA" />
+      Hubungi via WhatsApp
+    </a>
+
+    <a class="link-button" href= "https://docs.google.com/forms/d/e/1FAIpQLSdB7XTXSf26yGU6oP0O830xY9fNm23F8_SscUa0Zi5sv3ki2w/viewform?usp=publish-editor" target="_blank">
+      <img src="aset/gambar2.jpg" alt="Formulir" />
+      Formulir Pendaftaran
+    </a>
+
+    <a class="link-button" href= "https://drive.google.com/file/d/1mc2z5CvwWe76Xygts4uNaq2uCh-SbTRU/view?usp=drivesdk" target="_blank">
+      <img src="aset/gambar1.png" alt="PDF" />
+      Brosur Reguler
+    </a>
+
+    <a class="link-button" href="https://youtu.be/J0083FkgUKU" target="_blank">
+      <img src="aset/gambar3.png" alt="YouTube" />
+      Video PPDB
+    </a>
+
+    <a class="link-button" href="https://www.google.com/maps/place/Pesantren+Syeikh+Nawawi,+KH+Ma'ruf+Amin/@-6.0375358,106.3755742,17z/data=!3m1!4b1!4m6!3m5!1s0x2e41fa44d2fab40f:0x28cb36097a9ed839!8m2!3d-6.0375411!4d106.3781491!16s%2Fg%2F11c2q3n8f6?authuser=0&entry=ttu&g_ep=EgoyMDI1MDczMC4wIKXMDSoASAFQAw%3D%3D" target="_blank">
+      <img src="https://cdn-icons-png.flaticon.com/512/684/684908.png" alt="Maps" />
+      Lokasi Pesantren An Nawawi Tanara
+    </a>
+
+    <div class="social-icons">
+      <a href="https://www.instagram.com/penata.official/" target="_blank">
+        <img src="https://cdn-icons-png.flaticon.com/512/1384/1384063.png" alt="Instagram" />
+      </a>
+      <a href="https://www.tiktok.com/@penata.official" target="_blank">
+        <img src="https://cdn-icons-png.flaticon.com/512/3046/3046121.png" alt="TikTok" />
+      </a>
+      <a href="https://www.youtube.com/@penataofficial" target="_blank">
+        <img src="https://cdn-icons-png.flaticon.com/512/1384/1384060.png" alt="YouTube" />
+      </a>
+      <a href="https://www.facebook.com/p/Pesantren-An-Nawawi-Tanara-Penata-100084991315079" target="_blank">
+        <img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="Facebook" />
+      </a>
+    </div>
+  <div class="footer">
+    &copy; 2025 Pesantren An-Nawawi Tanara. All rights reserved.
+  </div>
+</body>
+</html>
